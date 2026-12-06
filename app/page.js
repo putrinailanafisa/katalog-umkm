@@ -63,7 +63,7 @@ export default async function Home({ searchParams }) {
         <header>
           <div>
             <h1>Halo, selamat datang!</h1>
-            <p>Katalog produk UMKM</p>
+            <p>Pesan menu favoritmu hari ini</p>
           </div>
           <Form className="cari" action="/">
             <input name="cari" defaultValue={cari} placeholder="Cari menu..." aria-label="Cari menu" />
